@@ -1,0 +1,23 @@
+---
+import Chrome from "../components/Chrome.astro";
+import Banner from "../components/Banner.astro";
+import catalog from "../data/catalog.json";
+import { siteContact } from "../data/contact";
+
+const pagina = catalog.pages["/local/"];
+---
+
+<Chrome title={pagina.title} description={pagina.description}>
+	<Banner title="Onde Estamos" />
+	<section class="mx-auto max-w-3xl px-4 py-14">
+		<h2 class="font-display text-3xl font-medium text-[#00A9B0]">Consultório</h2>
+		<p class="mt-4">{siteContact.address}</p>
+		<p class="capturar-telefone mt-3">
+			<a href="/obrigado-ligacao/" class="telefone text-[#E16FA3]">{siteContact.phoneDisplay}</a>
+		</p>
+		<a href="/obrigado/" class="capturar-whatsapp whatsapp mt-6 inline-flex rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
+			<span class="whatsapp">Agende sua consulta</span>
+		</a>
+		<iframe class="mt-8 h-80 w-full rounded-2xl border-0" title="Dra. Mariana Mazzini Raiko - Oftalmologista Infantil" src={siteContact.mapSrc} loading="lazy"></iframe>
+	</section>
+</Chrome>

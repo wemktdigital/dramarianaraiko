@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from "astro:content";
+import Chrome from "../../components/Chrome.astro";
+import Banner from "../../components/Banner.astro";
+
+export async function getStaticPaths() {
+	const posts = await getCollection("blog");
+	return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+---
+
+<Chrome title={`${post.data.title} - Dra. Mariana Raiko`} description={post.data.excerpt}>
+	<Banner title={post.data.title} />
+	<article class="prose-body mx-auto max-w-3xl space-y-4 px-4 py-14">
+		<Content />
+		<a href="/obrigado/" class="capturar-whatsapp whatsapp mt-8 inline-flex rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
+			<span class="whatsapp">Agende sua consulta</span>
+		</a>
+	</article>
+</Chrome>

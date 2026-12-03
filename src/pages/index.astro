@@ -1,0 +1,114 @@
+---
+import Chrome from "../components/Chrome.astro";
+import catalog from "../data/catalog.json";
+
+const ordemDoencas = [
+	"estrabismo-cirurgia-e-tratamento",
+	"ambliopia-olho-preguicoso",
+	"miopia-astigmatismo-e-hipermetropia",
+	"ceratocone",
+	"alergias-oculares-e-conjuntivites",
+	"blefarite-hordeolo-e-calazio",
+	"obstrucao-das-vias-lacrimais",
+	"disturbios-da-motilidade-ocular",
+];
+const ordemExames = [
+	"teste-de-acuidade-visual",
+	"refracao",
+	"teste-ortoptico",
+	"teste-de-estereopsia-visao-3d",
+	"teste-de-visao-de-cores",
+	"teste-de-sensibilidade-ao-contraste",
+	"teste-do-olhinho",
+	"biomicroscopia",
+	"mapeamento-de-retina",
+	"tonometria-icare",
+	"retinografia-portatil",
+];
+const porSlug = Object.fromEntries(catalog.items.map((item) => [item.slug, item]));
+const doencas = ordemDoencas.map((slug) => porSlug[slug]);
+const exames = ordemExames.map((slug) => porSlug[slug]);
+const credenciais = [
+	"Graduação em medicina pela Faculdade de Medicina de Campos",
+	"Residência médica pelo Instituto de Oftalmologia Tadeu Cvintal",
+	"Fellow em Córnea e Doenças Externas pela USP",
+	"Fellow em Estrabismo pela USP",
+];
+const home = catalog.pages["/"];
+---
+
+<Chrome title={home.title} description={home.description} preloadImage="/imagens/hero-desktop.webp">
+	<section class="relative min-h-[700px] text-white">
+		<picture>
+			<source media="(min-width: 768px)" srcset="/imagens/hero-desktop.webp" />
+			<img src="/imagens/hero-mobile.webp" alt="" class="absolute inset-0 h-full w-full object-cover object-[77%_center] md:object-right" width="1440" height="700" fetchpriority="high" />
+		</picture>
+		<div class="absolute inset-0 bg-gradient-to-r from-black/50 via-black/20 to-transparent"></div>
+		<div class="relative z-10 mx-auto flex min-h-[700px] max-w-6xl items-center px-6 py-16">
+			<div class="max-w-xl">
+				<h2 class="font-display text-3xl font-medium md:text-4xl">Dra. Mariana Mazzini Raiko</h2>
+				<p class="mt-3 text-sm">CRM-SP 133235 • RQE 49409</p>
+				<h1 class="mt-6 font-display text-3xl font-medium leading-snug md:text-4xl">
+					Especialista em Oftalmopediatria e Estrabismo adulto e infantil
+				</h1>
+				<p id="credencial" class="mt-4 h-12 text-sm leading-relaxed text-white/90">{credenciais[0]}</p>
+				<div class="mt-6 flex flex-wrap gap-3">
+					<a href="/obrigado/" class="capturar-whatsapp whatsapp inline-flex items-center gap-2 rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
+						<span class="whatsapp">Agende sua consulta</span>
+					</a>
+					<a href="/sobre/" class="inline-flex items-center rounded-full border border-white px-[25px] py-[13px] font-display text-sm font-semibold text-white">
+						Conheça a Dra. Mariana
+					</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section class="mx-auto max-w-6xl px-4 py-16">
+		<h2 class="text-center font-display text-4xl font-medium text-[#00A9B0]">Doenças e Tratamentos</h2>
+		<div class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+			{
+				doencas.map((item) => (
+					<article class="overflow-hidden rounded-2xl bg-white shadow-sm">
+						{item.image && <img src={item.image} alt="" class="h-40 w-full object-cover" />}
+						<div class="p-4">
+							<h3 class="font-display text-lg font-medium">
+								<a href={item.url}>{item.name}</a>
+							</h3>
+							<p class="mt-2 line-clamp-4 text-sm leading-relaxed text-[#5c5c5c]">{item.excerpt}</p>
+							<a href={item.url} class="mt-3 inline-block text-sm font-semibold text-[#E16FA3]">Saiba mais</a>
+						</div>
+					</article>
+				))
+			}
+		</div>
+		<p class="mt-8 text-center">
+			<a href="/doencas-e-tratamentos/" class="inline-flex rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">Ver tudo</a>
+		</p>
+	</section>
+
+	<section class="bg-white/60 py-16">
+		<div class="mx-auto max-w-6xl px-4">
+			<h2 class="text-center font-display text-4xl font-medium text-[#00A9B0]">Exames Realizados</h2>
+			<ul class="mt-8 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+				{
+					exames.map((item) => (
+						<li>
+							<a href={item.url} class="font-display text-lg font-medium text-[#E16FA3] hover:underline">
+								{item.name}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</div>
+	</section>
+	<script is:inline define:vars={{ credenciais }}>
+		const el = document.getElementById("credencial");
+		let i = 0;
+		setInterval(() => {
+			i = (i + 1) % credenciais.length;
+			if (el) el.textContent = credenciais[i];
+		}, 3000);
+	</script>
+</Chrome>

@@ -1,0 +1,23 @@
+---
+import Layout from "../layouts/Layout.astro";
+import catalog from "../data/catalog.json";
+
+const pagina = catalog.pages["/obrigado-ligacao/"];
+---
+
+<Layout title={pagina.title} description={pagina.description}>
+	<main class="flex min-h-screen items-center justify-center px-4">
+		<a id="telefoneLink" href="tel:+5511945107074" class="capturar-telefone telefone inline-flex rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
+			<span class="telefone">Ligando para (11) 94510-7074</span>
+		</a>
+	</main>
+	<script is:inline>
+		setTimeout(function () {
+			const telefoneTexto = document.getElementById("telefoneLink")?.innerText || "";
+			const numeroFormatado = telefoneTexto.replace(/\D/g, "");
+			if (numeroFormatado.length >= 10) {
+				window.location.href = "tel:" + numeroFormatado;
+			}
+		}, 2000);
+	</script>
+</Layout>

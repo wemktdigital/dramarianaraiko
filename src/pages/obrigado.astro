@@ -1,0 +1,29 @@
+---
+import Layout from "../layouts/Layout.astro";
+import catalog from "../data/catalog.json";
+import { siteContact } from "../data/contact";
+
+const pagina = catalog.pages["/obrigado/"];
+---
+
+<Layout title={pagina.title} description={pagina.description}>
+	<main class="flex min-h-screen items-center justify-center px-4">
+		<a id="whatsappLink" href={siteContact.whatsappApi} class="capturar-whatsapp whatsapp inline-flex items-center gap-2 rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
+			<span class="whatsapp">Você será direcionado para o nosso WhatsApp...</span>
+		</a>
+	</main>
+	<script is:inline>
+		setTimeout(function () {
+			const whatsappLink = document.getElementById("whatsappLink").href;
+			let referrerUrl = "";
+			if (document.referrer) {
+				const anterior = new URL(document.referrer);
+				referrerUrl = anterior.origin + anterior.pathname;
+			}
+			const titleParts = document.title.split("–");
+			const simpleTitle = titleParts.length > 1 ? titleParts[1].trim() : document.title;
+			const finalMessage = "Olá, encontrei o " + simpleTitle + " pelo site " + referrerUrl + ", e gostaria de agendar uma consulta";
+			window.location.href = whatsappLink + "&text=" + encodeURIComponent(finalMessage);
+		}, 2000);
+	</script>
+</Layout>

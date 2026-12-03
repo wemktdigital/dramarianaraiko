@@ -1,0 +1,269 @@
+@import "tailwindcss";
+
+@font-face {
+	font-family: 'DM Sans';
+	src: url('/fonts/dm-sans-variable.woff2') format('woff2-variations');
+	font-weight: 100 1000;
+	font-display: swap;
+	font-style: normal;
+}
+
+/*
+ * Paleta da Dra. Mariana Raiko, medida no site no ar.
+ * Fundo #FFFEFA · teal #00A9B0 · rosa #E16FA3 · ouro #EFBD5C
+ */
+@theme {
+	--color-brand-dark: #1e1e1e;
+	--color-brand-primary: #00a9b0;
+	--color-brand-accent: #e16fa3;
+	--color-brand-highlight: #f7d6e6;
+	--color-brand-edge: #d9d4c8;
+	--color-brand-light: #fffefa;
+
+	--color-brand-navy: #00a9b0;
+	--color-hero-bg: #1e1e1e;
+	--color-hero-teal: #00a9b0;
+	--color-brand-teal: #00a9b0;
+	--color-hero-gold: #efbd5c;
+	--color-brand-gold: #efbd5c;
+	--color-brand-gold-warm: #efbd5c;
+
+	--color-brand-beige: #fffefa;
+	--color-brand-canvas: #fffefa;
+	--color-brand-ink: #1e1e1e;
+	--color-brand-muted: #5c5c5c;
+	--color-brand-gray-dark: #1e1e1e;
+	--color-brand-gray-medium: #3a3a3a;
+	--color-brand-gray-accent: #1e1e1e;
+
+	--font-sans: "Mulish Variable", Mulish, ui-sans-serif, system-ui, sans-serif;
+	--font-display: "Montserrat Variable", Montserrat, ui-sans-serif, sans-serif;
+}
+
+@layer base {
+	html {
+		scroll-behavior: smooth;
+		scroll-padding-top: 5rem;
+		-webkit-font-smoothing: antialiased;
+		-moz-osx-font-smoothing: grayscale;
+	}
+
+
+	body {
+		font-family: var(--font-sans);
+		font-size: 1rem;
+		line-height: 1.5;
+		color: var(--color-brand-ink);
+	}
+}
+
+@layer components {
+	.page-container {
+		@apply mx-auto w-full max-w-6xl px-4 md:px-6;
+	}
+
+	.page-container--narrow {
+		@apply mx-auto w-full max-w-3xl px-4 md:px-6;
+	}
+
+	.page-container--hero-text {
+		@apply mx-auto w-full max-w-4xl px-4 text-center md:px-6;
+	}
+
+	.section-y {
+		@apply py-16 md:py-24;
+	}
+
+	.section-y--tight {
+		@apply py-14 md:py-20;
+	}
+
+	.section-band {
+		@apply border-b border-brand-edge/20 bg-brand-canvas py-12 md:py-16;
+	}
+
+	.section-kicker {
+		@apply text-2xl text-brand-accent;
+	}
+
+	.section-title {
+		@apply text-2xl font-bold tracking-tight text-white md:text-3xl;
+	}
+
+	.page-title {
+		@apply text-3xl font-bold tracking-tight text-brand-navy md:text-4xl;
+	}
+
+	.section-lead {
+		@apply mt-3 max-w-2xl text-base leading-relaxed text-brand-muted md:text-lg;
+	}
+
+	.section-lead--center {
+		@apply mx-auto text-center;
+	}
+
+	.page-hero-title {
+		@apply text-3xl font-semibold tracking-tight text-brand-light md:text-4xl lg:text-5xl;
+	}
+
+	.page-hero-lead {
+		@apply mt-4 max-w-2xl text-base leading-relaxed text-brand-muted md:text-lg;
+	}
+
+	.card-title {
+		@apply font-semibold text-white;
+	}
+
+	.link-back {
+		@apply text-sm font-semibold text-brand-primary transition hover:text-brand-accent hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary focus-visible:ring-offset-2;
+	}
+
+	.prose-body {
+		@apply text-base leading-relaxed text-brand-ink;
+	}
+
+	/* Gradiente sutil só em destaque (premium), reutilizável */
+	.text-gradient-premium {
+		@apply bg-gradient-to-r from-brand-primary to-brand-accent bg-clip-text text-transparent;
+	}
+
+	/*
+	 * Cards high-ticket: borda fina slate-700 suave + sombra profunda discreta
+	 */
+	.card-premium {
+		@apply rounded-2xl border border-white/10 bg-brand-gray-accent;
+		box-shadow:
+			0 1px 2px rgba(0, 0, 0, 0.1),
+			0 12px 32px -10px rgba(0, 0, 0, 0.25);
+	}
+
+	.card-premium-interactive {
+		@apply rounded-2xl border border-white/10 bg-brand-gray-accent transition duration-300 ease-out;
+		box-shadow:
+			0 1px 2px rgba(0, 0, 0, 0.1),
+			0 12px 32px -10px rgba(0, 0, 0, 0.25);
+	}
+
+	.card-premium-interactive:hover {
+		@apply -translate-y-0.5 border-brand-primary/40;
+		box-shadow:
+			0 2px 4px rgba(0, 36, 84, 0.06),
+			0 22px 48px -12px rgba(98, 194, 201, 0.22),
+			0 0 0 1px rgba(98, 194, 201, 0.12);
+	}
+
+	.card-premium-photo {
+		@apply overflow-hidden rounded-2xl border border-brand-edge/30 bg-brand-beige;
+		box-shadow:
+			0 4px 20px -6px rgba(0, 36, 84, 0.18),
+			0 0 0 1px rgba(51, 85, 120, 0.1);
+	}
+
+	.card-premium-glass {
+		@apply rounded-2xl border border-white/12 bg-white/5 shadow-lg backdrop-blur-sm;
+		box-shadow: 0 8px 32px -8px rgba(0, 36, 84, 0.45);
+	}
+}
+
+@layer components {
+	.btn-light {
+		position: relative;
+		overflow: hidden;
+		isolation: isolate;
+		transition:
+			box-shadow 0.35s ease,
+			transform 0.2s ease,
+			filter 0.2s ease;
+	}
+
+	.btn-light::after {
+		content: "";
+		position: absolute;
+		top: 0;
+		left: -120%;
+		z-index: 0;
+		width: 70%;
+		height: 100%;
+		background: linear-gradient(105deg,
+				transparent 0%,
+				rgba(255, 255, 255, 0.35) 45%,
+				rgba(255, 255, 255, 0.08) 55%,
+				transparent 100%);
+		transform: skewX(-18deg);
+		pointer-events: none;
+		opacity: 0;
+		transition:
+			left 0.6s cubic-bezier(0.22, 1, 0.36, 1),
+			opacity 0.3s ease;
+	}
+
+	.btn-light:hover::after,
+	.btn-light:focus-visible::after {
+		left: 120%;
+		opacity: 1;
+	}
+
+	.btn-light:hover,
+	.btn-light:focus-visible {
+		transform: translateY(-1px);
+	}
+
+	.btn-light--teal:hover,
+	.btn-light--teal:focus-visible {
+		box-shadow:
+			0 0 28px rgba(98, 194, 201, 0.5),
+			0 0 56px rgba(143, 216, 223, 0.28),
+			0 12px 32px rgba(0, 36, 84, 0.4);
+	}
+
+	.btn-light--brand:hover,
+	.btn-light--brand:focus-visible {
+		box-shadow:
+			0 0 26px rgba(98, 194, 201, 0.45),
+			0 0 52px rgba(143, 216, 223, 0.22),
+			0 12px 28px rgba(0, 36, 84, 0.15);
+	}
+
+	.btn-light--outline:hover,
+	.btn-light--outline:focus-visible {
+		box-shadow:
+			0 0 32px rgba(98, 194, 201, 0.2),
+			0 0 48px rgba(184, 236, 240, 0.12),
+			inset 0 0 24px rgba(255, 255, 255, 0.04);
+	}
+
+	.btn-light--whatsapp:hover,
+	.btn-light--whatsapp:focus-visible {
+		transform: translateY(-2px) scale(1.05);
+		box-shadow:
+			0 0 26px rgba(37, 211, 102, 0.55),
+			0 0 50px rgba(37, 211, 102, 0.28),
+			0 12px 28px rgba(0, 0, 0, 0.2);
+	}
+}
+
+/* Ocultar branding do Elfsight - Corrigido para não afetar as fotos */
+a[href*="elfsight.com"],
+a[href*="elfsight-feed"],
+.eapps-link,
+a[class*="eapps-link"] {
+	display: none !important;
+	opacity: 0 !important;
+	visibility: hidden !important;
+	pointer-events: none !important;
+	height: 0 !important;
+	width: 0 !important;
+	margin: 0 !important;
+	padding: 0 !important;
+	position: absolute !important;
+	z-index: -1 !important;
+}
+
+/* 
+ * Correção para GTM: Captura de Click URL em botões de contato
+ * Impede que o clique seja registrado nos elementos filhos (ícone/texto),
+ * garantindo que o GTM identifique a tag <a> pai e seu atributo href.
+ */
+a.whatsapp * {
+	pointer-events: none;
+}
