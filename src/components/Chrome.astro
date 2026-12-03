@@ -11,7 +11,6 @@ interface Props {
 }
 
 const { title, description, preloadImage } = Astro.props;
-const path = Astro.url.pathname;
 const bio = [
 	"A Dra. Mariana é médica oftalmologista formada pela Faculdade de Medicina de Campos. Nascida em Minas Gerais, veio para São Paulo em 2008 para fazer a Residência Médica no Instituto de Oftalmologia Tadeu Cvintal. Realizou especialização em Estrabismo, Oftalmopediatria e Córnea pela Faculdade de Medicina da Universidade de São Paulo (FMUSP).",
 	"Possui título de especialista pelo Conselho Brasileiro de Oftalmologia (CBO) e pelo International Council of Opthalmology (ICO). É membro da Sociedade Brasileira de Oftalmologia Pediátrica (SBOP) e do Centro Brasileiro de Estrabismo (CBE).",
@@ -21,8 +20,8 @@ const bio = [
 ---
 
 <Layout title={title} description={description} preloadImage={preloadImage}>
-	<header class="sticky top-0 z-40 border-b border-black/5 bg-[#FFFEFA]">
-		<div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
+	<header class="sticky top-0 z-40 bg-[#FFFEFA]">
+		<div class="faixa flex h-[100px] items-center gap-4">
 			<a href="/" aria-label="Página inicial" class="shrink-0">
 				<img src="/imagens/logo.png" alt="Dra. Mariana Raiko Oftalmopediatria" class="h-14 w-auto md:h-16" width="592" height="246" />
 			</a>
@@ -31,10 +30,7 @@ const bio = [
 					headerNav.map((item) => (
 						<a
 							href={item.href}
-							class:list={[
-								"px-4 py-3 font-display text-base font-medium text-[#00A9B0]",
-								path === item.href && "underline decoration-2 underline-offset-8",
-							]}
+							class="px-4 py-3 font-display text-base font-medium text-[#00A9B0]"
 						>
 							{item.label}
 						</a>
@@ -66,54 +62,66 @@ const bio = [
 	</header>
 	<slot />
 	<footer class="bg-[#FFFEFA] text-[#1e1e1e]">
-		<section class="mx-auto grid max-w-6xl items-center gap-8 px-4 py-14 md:grid-cols-[280px_1fr]">
-			<img src="/imagens/dra.webp" alt="" class="mx-auto w-full max-w-xs rounded-2xl object-cover" width="683" height="1024" />
-			<div>
-				<img src="/imagens/marca.png" alt="" class="mb-4 h-16 w-16" width="516" height="516" />
-				<h2 class="font-display text-3xl font-medium text-[#00A9B0]">Sobre a Dra. Mariana Mazzini Raiko</h2>
-				<p class="mt-2 text-sm">{siteContact.crm}</p>
-				{bio.map((p) => <p class="mt-4 text-base leading-relaxed">{p}</p>)}
-				<a href="/obrigado/" class="capturar-whatsapp whatsapp mt-6 inline-flex items-center gap-2 rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
-					<span class="whatsapp">Agende sua consulta</span>
-				</a>
+		<section id="sobre" class="bloco-sobre">
+			<div class="faixa sobre-grade">
+				<img src="/imagens/dra.webp" alt="" width="683" height="1024" />
+				<div>
+					<h2 class="titulo-secao" style="text-align:left">Sobre a Dra. Mariana Mazzini Raiko</h2>
+					<p class="mt-3 text-sm">{siteContact.crm}</p>
+					{bio.map((p) => <p class="mt-4 text-base leading-relaxed">{p}</p>)}
+					<a href="/obrigado/" class="capturar-whatsapp whatsapp btn-rosa mt-6">
+						<span class="whatsapp">Agende sua consulta</span>
+					</a>
+				</div>
 			</div>
 		</section>
-		<section class="mx-auto max-w-6xl px-4 pb-10 text-center">
-			<h2 class="font-display text-3xl font-medium text-[#00A9B0]">Acompanhe no Instagram</h2>
-			<a href={siteContact.instagramUrl} class="mt-3 inline-block text-[#E16FA3]" target="_blank" rel="noopener noreferrer">@{siteContact.instagramHandle}</a>
-			<script is:inline src="https://elfsightcdn.com/platform.js" async></script>
-			<div class="elfsight-app-ecf928ad-271a-4b89-a9ce-02a3c1129c89" data-elfsight-app-lazy></div>
-		</section>
-		<section class="mx-auto grid max-w-6xl gap-6 px-4 pb-12 md:grid-cols-2">
-			<div>
-				<h2 class="font-display text-3xl font-medium text-[#00A9B0]">Consultório</h2>
-				<p class="mt-3">Ambiente acolhedor e preparado para o atendimento de toda a família.</p>
-				<p>Equipamentos modernos e portáteis que garantem conforto e precisão na avaliação infantil.</p>
-				<p class="mt-4">{siteContact.address}</p>
-				<p class="capturar-telefone mt-2">
-					<a href="/obrigado-ligacao/" class="telefone text-[#E16FA3]">{siteContact.phoneDisplay}</a>
-				</p>
-				<a href="/obrigado/" class="capturar-whatsapp whatsapp mt-4 inline-flex rounded-full bg-[#E16FA3] px-[25px] py-[13px] font-display text-sm font-semibold text-white">
-					<span class="whatsapp">Agende sua consulta</span>
-				</a>
+		<section class="bloco-instagram">
+			<div class="faixa">
+				<h2 class="titulo-secao">Acompanhe no Instagram</h2>
+				<script is:inline src="https://elfsightcdn.com/platform.js" async></script>
+				<div class="elfsight-app-ecf928ad-271a-4b89-a9ce-02a3c1129c89 mt-6" data-elfsight-app-lazy></div>
 			</div>
-			<iframe class="h-72 w-full rounded-2xl border-0" title="Dra. Mariana Mazzini Raiko - Oftalmologista Infantil" src={siteContact.mapSrc} loading="lazy"></iframe>
 		</section>
-		<div class="border-t border-black/10 px-4 py-8 text-center text-sm">
-			<p>Copyright © 2025 Dra. Mariana Mazzini Raiko - Oftalmologista Infantil em São Paulo - SP / CRM-SP 133235 | RQE 49409. Todos direitos reservados</p>
-			<p class="mx-auto mt-4 max-w-3xl text-xs leading-relaxed text-[#5c5c5c]">
-				Este site está em conformidade com as diretrizes atualizadas do Manual de Publicidade Médica e do Código de Ética Médica. Caso identifique qualquer conteúdo que não esteja em conformidade, por favor, entre em contato.
-			</p>
-			<p class="mt-4 flex flex-wrap justify-center gap-4">
-				<a href="/termos-de-uso/" class="text-[#00A9B0]">Termos de Uso</a>
-				<a href="/politica-de-privacidade/" class="text-[#00A9B0]">Política de Privacidade</a>
-			</p>
-			<p class="mt-6 flex items-center justify-center gap-2 text-xs text-[#00A9B0]">
-				<WeMark />
-				<a href="https://wemarketingmedico.com.br/" class="hover:underline" target="_blank" rel="noopener noreferrer">Marketing Médico</a>
-				<span>&</span>
-				<a href="https://wemarketingdigital.com.br/" class="hover:underline" target="_blank" rel="noopener noreferrer">Criação de Sites</a>
-			</p>
+		<section class="bloco-consultorio">
+			<div class="faixa caixa-consultorio">
+				<img src="/imagens/consultorio.webp" alt="" width="1024" height="729" />
+				<div>
+					<h2 class="titulo-secao" style="text-align:left">Consultório</h2>
+					<p class="mt-4">Ambiente acolhedor e preparado para o atendimento de toda a família.</p>
+					<p class="mt-2">Equipamentos modernos e portáteis que garantem conforto e precisão na avaliação infantil.</p>
+					<p class="mt-4">{siteContact.address}</p>
+					<p class="capturar-telefone mt-2">
+						<a href="/obrigado-ligacao/" class="telefone text-[#E16FA3]">{siteContact.phoneDisplay}</a>
+					</p>
+					<a href="/obrigado/" class="capturar-whatsapp whatsapp btn-rosa mt-5">
+						<span class="whatsapp">Agende sua consulta</span>
+					</a>
+				</div>
+			</div>
+		</section>
+		<div class="rodape-teal">
+			<div class="faixa rodape-grade">
+				<img src="/imagens/selo-footer.png" alt="" width="800" height="804" />
+				<div>
+					<nav aria-label="Menu do rodapé">
+						<a href="/">Home</a>
+						<a href="/sobre/">Sobre</a>
+						<a href="/doencas-e-tratamentos/">Doenças e Tratamentos</a>
+						<a href="/local/">Local</a>
+						<a href="/contato/">Contato</a>
+						<a href="/termos-de-uso/">Termos de Uso</a>
+						<a href="/politica-de-privacidade/">Política de Privacidade</a>
+					</nav>
+					<p class="legal">Este site está em conformidade com as diretrizes atualizadas do Manual de Publicidade Médica e do Código de Ética Médica. Caso identifique qualquer conteúdo que não esteja em conformidade, por favor, entre em contato.</p>
+					<p class="copy">Copyright © 2025 Dra. Mariana Mazzini Raiko - Oftalmologista Infantil em São Paulo - SP / CRM-SP 133235 | RQE 49409. Todos direitos reservados</p>
+					<p class="rodape-we">
+						<WeMark />
+						<a href="https://wemarketingmedico.com.br/" target="_blank" rel="noopener noreferrer">Marketing Médico</a>
+						<span>&</span>
+						<a href="https://wemarketingdigital.com.br/" target="_blank" rel="noopener noreferrer">Criação de Sites</a>
+					</p>
+				</div>
+			</div>
 		</div>
 	</footer>
 	<script is:inline>
