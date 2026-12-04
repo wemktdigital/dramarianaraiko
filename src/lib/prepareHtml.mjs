@@ -109,10 +109,11 @@ export function prepareHtml(html) {
 		out = out.replace(/<meta charset="UTF-8">\s*/, '');
 		out = out.replace('<head>', '<head>\n<meta charset="UTF-8">');
 	}
-	if (!out.includes('class="we-ps-late"')) {
+	const shortPage = footerStartsOnFirstScreen(out);
+	if (!shortPage && !out.includes('class="we-ps-late"')) {
 		out = out.replace(/<style id="(loop-[^"]*)"/g, '<style id="$1" media="print" class="we-ps-late"');
 	}
-	if (!out.includes('id="we-ps-paint"')) {
+	if (!shortPage && !out.includes('id="we-ps-paint"')) {
 		out = out.replace(
 			/(<img\b[^>]*class="[^"]*\bwe-ps-(?:hero|banner|lcp)\b[^>]*>)/,
 			'$1' + PAINT_YIELD
@@ -124,11 +125,7 @@ export function prepareHtml(html) {
 		}
 		out = out.replace('</body>', LATE_CSS + '</body>');
 	}
-	if (footerStartsOnFirstScreen(out)) {
-		out = out.replace(
-			/<link rel="stylesheet" data-we-href="([^"]+)" media="print" data-we-css="1">/g,
-			'<link rel="stylesheet" href="$1">'
-		);
+	if (shortPage) {
 		out = out.replace(
 			/(<img\s+)fetchpriority="low" decoding="async" (width="683" height="1024" src="\/wp-content\/uploads\/2025\/10\/IMG_8217-683x1024\.jpg\.webp")/,
 			'$1fetchpriority="high" decoding="sync" $2'
