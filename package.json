@@ -1,7 +1,8 @@
 {
-  "name": "dramarianaraiko",
+  "name": "dramarianaraiko.com.br",
   "type": "module",
-  "version": "0.0.1",
+  "version": "1.0.0",
+  "homepage": "https://dramarianaraiko.com.br",
   "engines": {
     "node": "24.x"
   },
@@ -9,20 +10,10 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro",
-    "start": "node server.mjs"
+    "serve": "node server.js"
   },
   "dependencies": {
-    "@astrojs/node": "^10.0.4",
-    "@astrojs/sitemap": "^3.7.2",
-    "@dotlottie/player-component": "^2.7.12",
-    "@fontsource-variable/dm-sans": "^5.2.8",
-    "@fontsource-variable/montserrat": "^5.3.0",
-    "@fontsource-variable/mulish": "^5.3.0",
-    "@tailwindcss/vite": "^4.2.2",
-    "astro": "^6.1.1",
-    "compression": "^1.8.1",
-    "express": "^5.2.1",
-    "tailwindcss": "^4.2.2"
+    "astro": "^5.0.0",
+    "sharp": "^0.33.5"
   }
 }

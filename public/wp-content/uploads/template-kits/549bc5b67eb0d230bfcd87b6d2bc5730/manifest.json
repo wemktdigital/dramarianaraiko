@@ -1,0 +1,1667 @@
+{
+    "manifest_version": "1.0.21",
+    "title": "Mindio - Psychology & Counseling Elementor Template Kit",
+    "page_builder": "elementor",
+    "kit_version": "1.0.0",
+    "templates": [
+        {
+            "name": "Global Kit Styles",
+            "screenshot": "screenshots\/global-kit-styles.jpg",
+            "source": "templates\/global.json",
+            "preview_url": "https:\/\/askproject.net",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "global-styles",
+                "include_in_zip": "1",
+                "elementor_pro_required": null,
+                "additional_template_information": [
+                    "These are the global theme styles configured through the Elementor Theme Styles area."
+                ]
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Header",
+            "screenshot": "screenshots\/header.jpg",
+            "source": "templates\/header.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/header\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-header",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Form Newsletter",
+            "screenshot": "screenshots\/form-newsletter.jpg",
+            "source": "templates\/form-newsletter.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/form-newsletter\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Footer",
+            "screenshot": "screenshots\/footer.jpg",
+            "source": "templates\/footer.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/footer\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-footer",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Home",
+            "screenshot": "screenshots\/home.jpg",
+            "source": "templates\/home.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/home\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-home",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "About",
+            "screenshot": "screenshots\/about.jpg",
+            "source": "templates\/about.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/about\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Services",
+            "screenshot": "screenshots\/services.jpg",
+            "source": "templates\/services.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/services\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Service Detail",
+            "screenshot": "screenshots\/service-detail.jpg",
+            "source": "templates\/service-detail.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/service-detail\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Appointment",
+            "screenshot": "screenshots\/appointment.jpg",
+            "source": "templates\/appointment.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/appointment\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "FAQs",
+            "screenshot": "screenshots\/faqs.jpg",
+            "source": "templates\/faqs.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/faqs\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Form Contact",
+            "screenshot": "screenshots\/form-contact.jpg",
+            "source": "templates\/form-contact.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/form-contact\/",
+            "type": "section",
+            "category": "section",
+            "metadata": {
+                "template_type": "section-other",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Contact",
+            "screenshot": "screenshots\/contact.jpg",
+            "source": "templates\/contact.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/contact\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Pricing",
+            "screenshot": "screenshots\/pricing.jpg",
+            "source": "templates\/pricing.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/pricing\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Team",
+            "screenshot": "screenshots\/team.jpg",
+            "source": "templates\/team.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/team\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Blog",
+            "screenshot": "screenshots\/blog.jpg",
+            "source": "templates\/blog.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/blog\/",
+            "type": "page",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-page",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "Single Post",
+            "screenshot": "screenshots\/single-post.jpg",
+            "source": "templates\/single-post.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/single-post\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-post",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        },
+        {
+            "name": "404 Page",
+            "screenshot": "screenshots\/404-page.jpg",
+            "source": "templates\/404-page.json",
+            "preview_url": "https:\/\/askproject.net\/mindio\/template-kit\/404-page\/",
+            "type": "section",
+            "category": "page",
+            "metadata": {
+                "template_type": "single-404",
+                "include_in_zip": "1",
+                "elementor_pro_required": null
+            },
+            "elementor_pro_required": false
+        }
+    ],
+    "required_plugins": [
+        {
+            "name": "Gum Elementor Addon",
+            "version": "1.3.4",
+            "file": "gum-elementor-addon\/gum-elementor-addon.php",
+            "author": "TemeGUM"
+        },
+        {
+            "name": "MetForm",
+            "version": "3.8.6",
+            "file": "metform\/metform.php",
+            "author": "Wpmet"
+        },
+        {
+            "name": "Elementor",
+            "version": "3.21.2",
+            "file": "elementor\/elementor.php",
+            "author": "Elementor.com"
+        },
+        {
+            "name": "ElementsKit Lite",
+            "version": "3.1.2",
+            "file": "elementskit-lite\/elementskit-lite.php",
+            "author": "Wpmet"
+        }
+    ],
+    "images": [
+        {
+            "filename": "logo_Asset-1.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/logo_Asset-1-800x240.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                },
+                {
+                    "source": "templates\/footer.json",
+                    "name": "Footer"
+                }
+            ],
+            "filesize": 18109,
+            "dimensions": [
+                1001,
+                300
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "logo_Asset-2.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/logo_Asset-2-800x241.png",
+            "templates": [
+                {
+                    "source": "templates\/header.json",
+                    "name": "Header"
+                }
+            ],
+            "filesize": 18193,
+            "dimensions": [
+                1001,
+                301
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "group-of-diverse-group-of-business-people-having-a-2C3S8GA.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/group-of-diverse-group-of-business-people-having-a-2C3S8GA-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 223832,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-2C3S8GA"
+        },
+        {
+            "filename": "male-psychologist-supporting-client-MGD9W8K.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/male-psychologist-supporting-client-MGD9W8K-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 212481,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-MGD9W8K"
+        },
+        {
+            "filename": "couple-sitting-at-psychologist-DBDVZ4S.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/couple-sitting-at-psychologist-DBDVZ4S-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 197595,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DBDVZ4S"
+        },
+        {
+            "filename": "psychology-therapy-at-office-AT2QCCW.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/psychology-therapy-at-office-AT2QCCW-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 237779,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-AT2QCCW"
+        },
+        {
+            "filename": "woman-at-psychology-therapy-H8WFK9J.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/woman-at-psychology-therapy-H8WFK9J-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 189011,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-H8WFK9J"
+        },
+        {
+            "filename": "high-angle-view-of-joyful-multiethnic-female-frien-N2B3Z9V.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/high-angle-view-of-joyful-multiethnic-female-frien-N2B3Z9V-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                },
+                {
+                    "source": "templates\/single-post.json",
+                    "name": "Single Post"
+                }
+            ],
+            "filesize": 250707,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-N2B3Z9V"
+        },
+        {
+            "filename": "portrait-of-good-looking-arabic-man-in-turtleneck-HNZS2UB.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/portrait-of-good-looking-arabic-man-in-turtleneck-HNZS2UB-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 150758,
+            "dimensions": [
+                1200,
+                1200
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-HNZS2UB"
+        },
+        {
+            "filename": "elegant-young-woman-portrait-XSR9PFA.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/elegant-young-woman-portrait-XSR9PFA-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 112565,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-XSR9PFA"
+        },
+        {
+            "filename": "portrait-of-mature-man-with-grey-hair-and-stubble-N2FETGY.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/portrait-of-mature-man-with-grey-hair-and-stubble-N2FETGY-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 103662,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-N2FETGY"
+        },
+        {
+            "filename": "portrait-of-positive-glad-ginger-young-female-has-DFTL64Z.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/portrait-of-positive-glad-ginger-young-female-has-DFTL64Z-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 83329,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DFTL64Z"
+        },
+        {
+            "filename": "iconn.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/iconn.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 41076,
+            "dimensions": [
+                500,
+                500
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "confident-mature-counselor-looking-at-patient-with-8373U2N.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/confident-mature-counselor-looking-at-patient-with-8373U2N-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 129549,
+            "dimensions": [
+                1200,
+                1800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-8373U2N"
+        },
+        {
+            "filename": "young-smiling-black-man-giving-hug-to-african-amer-U9Q3MR4.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/young-smiling-black-man-giving-hug-to-african-amer-U9Q3MR4-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 140508,
+            "dimensions": [
+                1200,
+                1500
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-U9Q3MR4"
+        },
+        {
+            "filename": "client1.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client1-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 16183,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client2.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client2-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 18354,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client7.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client7-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 22594,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client3.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client3-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 13117,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client4.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client4-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 11089,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client5.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client5-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 15677,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client6.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client6-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 8817,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client8.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client8-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 12765,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client10.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client10-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 16341,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "client9.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/client9-800x480.png",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 12870,
+            "dimensions": [
+                1000,
+                600
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon1-1.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon1-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 71315,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon2-1.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon2-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 81496,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon3-1.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon3-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 62118,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon4-1.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon4-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 64871,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon5-1.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon5-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 69772,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon6-1.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon6-1-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                }
+            ],
+            "filesize": 66949,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "senior-professional-counselor-with-beard-holding-h-DPRL4CA.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/senior-professional-counselor-with-beard-holding-h-DPRL4CA-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 173569,
+            "dimensions": [
+                900,
+                1350
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DPRL4CA"
+        },
+        {
+            "filename": "handsome-businessman-in-glasses-looking-at-camera-26AAVKG.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/handsome-businessman-in-glasses-looking-at-camera-26AAVKG-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 130283,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-26AAVKG"
+        },
+        {
+            "filename": "vertical-shot-of-a-successful-middle-aged-woman-at-D86XSZB.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/vertical-shot-of-a-successful-middle-aged-woman-at-D86XSZB-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 169167,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-D86XSZB"
+        },
+        {
+            "filename": "confident-and-relaxed-bearded-and-brunette-man-in-R9GDWR6.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/confident-and-relaxed-bearded-and-brunette-man-in-R9GDWR6-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 88780,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-R9GDWR6"
+        },
+        {
+            "filename": "surprised-excited-woman-on-a-green-background-che-YGU2LQZ.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/surprised-excited-woman-on-a-green-background-che-YGU2LQZ-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 93698,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-YGU2LQZ"
+        },
+        {
+            "filename": "cropped-portrait-of-a-handsome-young-man-posing-in2-NASGBBF.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/cropped-portrait-of-a-handsome-young-man-posing-in2-NASGBBF-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 160998,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-NASGBBF"
+        },
+        {
+            "filename": "portrait-of-handsome-serious-businessman-in-suit-l-7NE2YMK.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/portrait-of-handsome-serious-businessman-in-suit-l-7NE2YMK-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 76255,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-7NE2YMK"
+        },
+        {
+            "filename": "sunny-girl-portrait-of-positive-and-cute-young-re-WPEKU5B.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/sunny-girl-portrait-of-positive-and-cute-young-re-WPEKU5B-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 122377,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-WPEKU5B"
+        },
+        {
+            "filename": "bearded-middled-aged-man-with-tattoo-sitting-on-le-9TWCXZC.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/bearded-middled-aged-man-with-tattoo-sitting-on-le-9TWCXZC-800x1200.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 150886,
+            "dimensions": [
+                1200,
+                1800
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-9TWCXZC"
+        },
+        {
+            "filename": "happy-young-black-man-looking-at-one-of-patients-d-UT6MESB.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/happy-young-black-man-looking-at-one-of-patients-d-UT6MESB-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/home.json",
+                    "name": "Home"
+                },
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                },
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                },
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                },
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                },
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 142830,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-UT6MESB"
+        },
+        {
+            "filename": "middle-aged-psychologist-in-glasses-sitting-and-ta-G3NUPA7.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/middle-aged-psychologist-in-glasses-sitting-and-ta-G3NUPA7-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/about.json",
+                    "name": "About"
+                }
+            ],
+            "filesize": 177083,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-G3NUPA7"
+        },
+        {
+            "filename": "female-patient-talks-about-her-problems-while-lyin-FZBUZGR.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/female-patient-talks-about-her-problems-while-lyin-FZBUZGR-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                },
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                }
+            ],
+            "filesize": 200106,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-FZBUZGR"
+        },
+        {
+            "filename": "icon1-black.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon1-black-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 80122,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon2-black.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon2-black-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 88191,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon3-black.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon3-black-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 68741,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon4-black.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon4-black-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 72036,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon5-black.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon5-black-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 74981,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "icon6-black.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/icon6-black-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/services.json",
+                    "name": "Services"
+                }
+            ],
+            "filesize": 72167,
+            "dimensions": [
+                1001,
+                1001
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        },
+        {
+            "filename": "meeting-portrait-or-happy-business-people-in-hudd-ZHRMV9T.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/meeting-portrait-or-happy-business-people-in-hudd-ZHRMV9T-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 236566,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-ZHRMV9T"
+        },
+        {
+            "filename": "psychologist-helping-man-to-cope-with-sufferings-J7FBFVF.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/psychologist-helping-man-to-cope-with-sufferings-J7FBFVF-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/service-detail.json",
+                    "name": "Service Detail"
+                },
+                {
+                    "source": "templates\/blog.json",
+                    "name": "Blog"
+                }
+            ],
+            "filesize": 215148,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-J7FBFVF"
+        },
+        {
+            "filename": "african-american-woman-speak-at-group-therapy-sess-Z6UBF46.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/african-american-woman-speak-at-group-therapy-sess-Z6UBF46-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/appointment.json",
+                    "name": "Appointment"
+                }
+            ],
+            "filesize": 177988,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-Z6UBF46"
+        },
+        {
+            "filename": "african-american-psychologist-talking-to-patient-a-SYW6P6T.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/african-american-psychologist-talking-to-patient-a-SYW6P6T-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/faqs.json",
+                    "name": "FAQs"
+                }
+            ],
+            "filesize": 152285,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-SYW6P6T"
+        },
+        {
+            "filename": "middle-aged-psychologist-in-glasses-sitting-near-m-2NNUKUS.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/middle-aged-psychologist-in-glasses-sitting-near-m-2NNUKUS-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 182306,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-2NNUKUS"
+        },
+        {
+            "filename": "motion-blur-of-businesswoman-walking-in-office-2VW2EMS.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/motion-blur-of-businesswoman-walking-in-office-2VW2EMS-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 192908,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-2VW2EMS"
+        },
+        {
+            "filename": "spacious-office-with-large-number-of-green-plants-GSQVNLT.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/spacious-office-with-large-number-of-green-plants-GSQVNLT-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 176303,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-GSQVNLT"
+        },
+        {
+            "filename": "multiethnic-business-people-working-together-in-th-3C8TPG6.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/multiethnic-business-people-working-together-in-th-3C8TPG6-800x800.jpg",
+            "templates": [
+                {
+                    "source": "templates\/contact.json",
+                    "name": "Contact"
+                }
+            ],
+            "filesize": 138448,
+            "dimensions": [
+                1000,
+                1000
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-3C8TPG6"
+        },
+        {
+            "filename": "young-confident-female-psychologist-in-suit-talkin-DB5XCK7.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/young-confident-female-psychologist-in-suit-talkin-DB5XCK7-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/pricing.json",
+                    "name": "Pricing"
+                }
+            ],
+            "filesize": 182877,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DB5XCK7"
+        },
+        {
+            "filename": "selective-focus-of-recruiter-and-african-american-7AUVJM5.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/selective-focus-of-recruiter-and-african-american-7AUVJM5-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 173440,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-7AUVJM5"
+        },
+        {
+            "filename": "young-confident-businessman-in-smart-casualwear-an-H4H2ZPF.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/young-confident-businessman-in-smart-casualwear-an-H4H2ZPF-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 159382,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-H4H2ZPF"
+        },
+        {
+            "filename": "portrait-of-young-multiracial-man-in-office-DBXGRPQ.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/portrait-of-young-multiracial-man-in-office-DBXGRPQ-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 145220,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-DBXGRPQ"
+        },
+        {
+            "filename": "happy-young-asian-businesswoman-crossing-her-arms-JBXKPEN.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/happy-young-asian-businesswoman-crossing-her-arms-JBXKPEN-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 142116,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-JBXKPEN"
+        },
+        {
+            "filename": "arabian-businessman-holding-tray-with-papers-near-E9ZXF5U.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/arabian-businessman-holding-tray-with-papers-near-E9ZXF5U-800x1000.jpg",
+            "templates": [
+                {
+                    "source": "templates\/team.json",
+                    "name": "Team"
+                }
+            ],
+            "filesize": 128989,
+            "dimensions": [
+                1000,
+                1250
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-E9ZXF5U"
+        },
+        {
+            "filename": "several-interracial-people-in-casualwear-sitting-i-ZRZC6A2.jpg",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/several-interracial-people-in-casualwear-sitting-i-ZRZC6A2-800x533.jpg",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 238071,
+            "dimensions": [
+                2100,
+                1400
+            ],
+            "image_source": "envato_elements",
+            "person_or_place": "yes",
+            "image_urls": "https:\/\/elements.envato.com\/image-ZRZC6A2"
+        },
+        {
+            "filename": "404_Asset-3.png",
+            "thumbnail_url": "https:\/\/askproject.net\/mindio\/wp-content\/uploads\/sites\/180\/2024\/04\/404_Asset-3-800x319.png",
+            "templates": [
+                {
+                    "source": "templates\/404-page.json",
+                    "name": "404 Page"
+                }
+            ],
+            "filesize": 13680,
+            "dimensions": [
+                1001,
+                399
+            ],
+            "image_source": "self_created",
+            "person_or_place": "no",
+            "image_urls": ""
+        }
+    ]
+}
