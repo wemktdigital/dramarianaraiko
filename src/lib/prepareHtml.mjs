@@ -20,8 +20,10 @@ gtag('set', 'url_passthrough', true);
 
 const LAYOUT_FIX = `<style id="we-fix-layout">
 .elementor-location-footer{content-visibility:visible!important;contain-intrinsic-size:none!important}
-.elementor-element-35c96c85{overflow-x:clip}
-.elementor-element-35c96c85>.e-con-inner>.elementor-shape-bottom{width:100vw;left:50%;right:auto;margin-left:-50vw}
+.elementor-element-35c96c85,
+.elementor-element-2fc6b05e{overflow-x:clip}
+.elementor-element-35c96c85>.e-con-inner>.elementor-shape-bottom,
+.elementor-element-2fc6b05e>.e-con-inner>.elementor-shape-bottom{width:100vw;left:50%;right:auto;margin-left:-50vw}
 </style>
 `;
 
