@@ -18,6 +18,13 @@ gtag('set', 'url_passthrough', true);
 </script>
 `;
 
+const LAYOUT_FIX = `<style id="we-fix-layout">
+.elementor-location-footer{content-visibility:visible!important;contain-intrinsic-size:none!important}
+.elementor-element-35c96c85{overflow-x:clip}
+.elementor-element-35c96c85>.e-con-inner>.elementor-shape-bottom{width:100vw;left:50%;right:auto;margin-left:-50vw}
+</style>
+`;
+
 export function prepareHtml(html) {
 	let out = html.replace(
 		'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});',
@@ -25,6 +32,9 @@ export function prepareHtml(html) {
 	);
 	if (!out.includes("gtag('set', 'ads_data_redaction'")) {
 		out = out.replace(GTM_MARKER, CONSENT_BEFORE_GTM + GTM_MARKER);
+	}
+	if (!out.includes('id="we-fix-layout"')) {
+		out = out.replace('</head>', LAYOUT_FIX + '</head>');
 	}
 	return out;
 }
