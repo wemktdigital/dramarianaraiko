@@ -103,7 +103,7 @@ export function prepareHtml(html) {
 		out = out.replace('</head>', CLICK_GUARD + '</head>');
 	}
 	if (!out.includes('id="we-fix-layout"')) {
-		out = out.replace('</head>', LAYOUT_FIX + '</head>');
+		out = out.replace(/(<style id="we-ps">[\s\S]*?<\/style>)/, '$1' + LAYOUT_FIX);
 	}
 	if (!out.includes('<head>\n<meta charset="UTF-8">') && !out.includes('<head><meta charset="UTF-8">')) {
 		out = out.replace(/<meta charset="UTF-8">\s*/, '');
