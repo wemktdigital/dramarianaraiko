@@ -56,7 +56,22 @@ document.addEventListener('click',function(ev){
 `;
 
 const PAINT_YIELD = '<script id="we-ps-paint">void 0</script>';
-const LATE_CSS = `<script id="we-ps-late-js">document.querySelectorAll("style.we-ps-late").forEach(function(s){s.media="all"});</script>`;
+const BELOW_FOLD = `<style id="we-ps-fold">html:not(.we-ps-on) .elementor-location-single>.e-con.e-parent~.e-con.e-parent{content-visibility:hidden!important}</style>`;
+const LATE_CSS = `<script id="we-ps-late-js">
+(function(){
+  function arm(){
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        document.documentElement.classList.add("we-ps-on");
+        document.querySelectorAll("style.we-ps-late").forEach(function(s){s.media="all"});
+      });
+    });
+  }
+  var hero=document.querySelector("img.we-ps-hero,img.we-ps-banner,img.we-ps-lcp");
+  if(hero&&!hero.complete){hero.addEventListener("load",arm);hero.addEventListener("error",arm);}
+  else arm();
+})();
+</script>`;
 
 function isConversionPage(html) {
 	return /rel="canonical" href="https:\/\/dramarianaraiko\.com\.br\/obrigado(-ligacao)?\/"/.test(html);
@@ -97,7 +112,10 @@ export function prepareHtml(html) {
 			'$1' + PAINT_YIELD
 		);
 	}
-	if (!out.includes('id="we-ps-late-js"') && out.includes('class="we-ps-late"')) {
+	if (!out.includes('id="we-ps-late-js"') && out.includes('id="we-ps-paint"')) {
+		if (!out.includes('id="we-ps-fold"')) {
+			out = out.replace('</head>', BELOW_FOLD + '</head>');
+		}
 		out = out.replace('</body>', LATE_CSS + '</body>');
 	}
 	return out;
