@@ -18,6 +18,9 @@ gtag('set', 'url_passthrough', true);
 </script>
 `;
 
+const GTM_DELAYED = 'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});';
+const GTM_IMMEDIATE = 'f.parentNode.insertBefore(j,f);';
+
 const LAYOUT_FIX = `<style id="we-fix-layout">
 .elementor-location-footer{content-visibility:visible!important;contain-intrinsic-size:none!important}
 .elementor-element-35c96c85,
@@ -27,16 +30,60 @@ const LAYOUT_FIX = `<style id="we-fix-layout">
 </style>
 `;
 
+const CLICK_GUARD = `<script id="we-gtm-click">
+document.addEventListener('click',function(ev){
+  if(window.__weGtmLive)return;
+  if(window.google_tag_manager&&window.google_tag_manager['GTM-PK2VKBB2']){window.__weGtmLive=1;return;}
+  var t=ev.target;
+  if(!t||!t.closest)return;
+  var link=t.closest('a');
+  if(!link||!link.closest('.capturar-whatsapp,.capturar-telefone,.capturar-doctoralia'))return;
+  ev.preventDefault();
+  ev.stopPropagation();
+  if(window.wePsRunThird)window.wePsRunThird();
+  var waited=0;
+  var timer=setInterval(function(){
+    waited+=50;
+    var live=window.google_tag_manager&&window.google_tag_manager['GTM-PK2VKBB2'];
+    if(live||waited>=1500){
+      clearInterval(timer);
+      window.__weGtmLive=1;
+      setTimeout(function(){link.click();},live?80:0);
+    }
+  },50);
+},true);
+</script>
+`;
+
+function isConversionPage(html) {
+	return /rel="canonical" href="https:\/\/dramarianaraiko\.com\.br\/obrigado(-ligacao)?\/"/.test(html);
+}
+
 export function prepareHtml(html) {
-	let out = html.replace(
-		'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});',
-		'f.parentNode.insertBefore(j,f);'
+	let out = html;
+	if (isConversionPage(out)) {
+		out = out.replace(GTM_DELAYED, GTM_IMMEDIATE);
+	}
+	out = out.replace(
+		/\s*\/\/ Reprocessamento periódico para elementos que carregam com delay\s*var tentativas = 0;[\s\S]*?\}, 1000\);/,
+		''
+	);
+	out = out.replace(
+		/\s*\/\/ Diagnóstico automático após 5 segundos\s*setTimeout\(function\(\) \{\s*window\.diagnosticarSistema\(\);\s*\}, 5000\);/,
+		''
 	);
 	if (!out.includes("gtag('set', 'ads_data_redaction'")) {
 		out = out.replace(GTM_MARKER, CONSENT_BEFORE_GTM + GTM_MARKER);
 	}
+	if (!isConversionPage(out) && !out.includes('id="we-gtm-click"')) {
+		out = out.replace('</head>', CLICK_GUARD + '</head>');
+	}
 	if (!out.includes('id="we-fix-layout"')) {
 		out = out.replace('</head>', LAYOUT_FIX + '</head>');
+	}
+	if (!out.includes('<head>\n<meta charset="UTF-8">') && !out.includes('<head><meta charset="UTF-8">')) {
+		out = out.replace(/<meta charset="UTF-8">\s*/, '');
+		out = out.replace('<head>', '<head>\n<meta charset="UTF-8">');
 	}
 	return out;
 }
