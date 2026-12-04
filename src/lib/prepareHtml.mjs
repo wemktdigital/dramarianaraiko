@@ -56,7 +56,7 @@ document.addEventListener('click',function(ev){
 `;
 
 const PAINT_YIELD = '<script id="we-ps-paint">void 0</script>';
-const BELOW_FOLD = `<style id="we-ps-fold">html:not(.we-ps-on) .elementor-location-single>.e-con.e-parent~.e-con.e-parent{content-visibility:hidden!important}</style>`;
+const BELOW_FOLD = `<style id="we-ps-fold">html:not(.we-ps-on) .elementor-location-single>.e-con.e-parent:has(>img.we-ps-hero)~.e-con.e-parent{content-visibility:hidden!important}</style>`;
 const LATE_CSS = `<script id="we-ps-late-js">
 (function(){
   function arm(){
