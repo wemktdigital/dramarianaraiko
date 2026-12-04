@@ -127,6 +127,10 @@ export function prepareHtml(html) {
 	}
 	if (shortPage) {
 		out = out.replace(
+			/<link rel="stylesheet" data-we-href="([^"]+)" media="print" data-we-css="1">/g,
+			'<link rel="stylesheet" href="$1">'
+		);
+		out = out.replace(
 			/(<img\s+)fetchpriority="low" decoding="async" (width="683" height="1024" src="\/wp-content\/uploads\/2025\/10\/IMG_8217-683x1024\.jpg\.webp")/,
 			'$1fetchpriority="high" decoding="sync" $2'
 		);
