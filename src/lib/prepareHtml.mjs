@@ -77,6 +77,12 @@ function isConversionPage(html) {
 	return /rel="canonical" href="https:\/\/dramarianaraiko\.com\.br\/obrigado(-ligacao)?\/"/.test(html);
 }
 
+function footerStartsOnFirstScreen(html) {
+	const content = html.indexOf('id="content"');
+	const footer = html.indexOf('data-elementor-type="footer"');
+	return content > 0 && footer > content && footer - content < 12000;
+}
+
 export function prepareHtml(html) {
 	let out = html;
 	if (isConversionPage(out)) {
@@ -117,6 +123,20 @@ export function prepareHtml(html) {
 			out = out.replace('</head>', BELOW_FOLD + '</head>');
 		}
 		out = out.replace('</body>', LATE_CSS + '</body>');
+	}
+	if (footerStartsOnFirstScreen(out)) {
+		out = out.replace(
+			/<link rel="stylesheet" data-we-href="(\/wp-content\/uploads\/elementor\/css\/post-81\.css[^"]*)" media="print" data-we-css="1">/,
+			'<link rel="stylesheet" href="$1">'
+		);
+		out = out.replace(
+			/(<img\s+)fetchpriority="low" decoding="async" (width="683" height="1024" src="\/wp-content\/uploads\/2025\/10\/IMG_8217-683x1024\.jpg\.webp")/,
+			'$1fetchpriority="high" decoding="sync" $2'
+		);
+		out = out.replace(
+			/(src="\/wp-content\/uploads\/2025\/10\/IMG_8217-683x1024\.jpg\.webp"[^>]*?) loading="lazy"/,
+			'$1 loading="eager"'
+		);
 	}
 	return out;
 }
