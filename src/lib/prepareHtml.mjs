@@ -126,7 +126,7 @@ export function prepareHtml(html) {
 	}
 	if (footerStartsOnFirstScreen(out)) {
 		out = out.replace(
-			/<link rel="stylesheet" data-we-href="(\/wp-content\/uploads\/elementor\/css\/post-81\.css[^"]*)" media="print" data-we-css="1">/,
+			/<link rel="stylesheet" data-we-href="([^"]+)" media="print" data-we-css="1">/g,
 			'<link rel="stylesheet" href="$1">'
 		);
 		out = out.replace(
