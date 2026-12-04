@@ -55,6 +55,9 @@ document.addEventListener('click',function(ev){
 </script>
 `;
 
+const PAINT_YIELD = '<script id="we-ps-paint">void 0</script>';
+const LATE_CSS = `<script id="we-ps-late-js">document.querySelectorAll("style.we-ps-late").forEach(function(s){s.media="all"});</script>`;
+
 function isConversionPage(html) {
 	return /rel="canonical" href="https:\/\/dramarianaraiko\.com\.br\/obrigado(-ligacao)?\/"/.test(html);
 }
@@ -84,6 +87,18 @@ export function prepareHtml(html) {
 	if (!out.includes('<head>\n<meta charset="UTF-8">') && !out.includes('<head><meta charset="UTF-8">')) {
 		out = out.replace(/<meta charset="UTF-8">\s*/, '');
 		out = out.replace('<head>', '<head>\n<meta charset="UTF-8">');
+	}
+	if (!out.includes('class="we-ps-late"')) {
+		out = out.replace(/<style id="(loop-[^"]*)"/g, '<style id="$1" media="print" class="we-ps-late"');
+	}
+	if (!out.includes('id="we-ps-paint"')) {
+		out = out.replace(
+			/(<img\b[^>]*class="[^"]*\bwe-ps-(?:hero|banner|lcp)\b[^>]*>)/,
+			'$1' + PAINT_YIELD
+		);
+	}
+	if (!out.includes('id="we-ps-late-js"') && out.includes('class="we-ps-late"')) {
+		out = out.replace('</body>', LATE_CSS + '</body>');
 	}
 	return out;
 }
