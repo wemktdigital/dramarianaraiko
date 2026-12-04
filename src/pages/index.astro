@@ -1,11 +1,9 @@
 ---
 import fs from 'node:fs';
 import path from 'node:path';
+import { prepareHtml } from '../lib/prepareHtml.mjs';
 
 const htmlPath = path.resolve('src/html/index.html');
-const html = fs.readFileSync(htmlPath, 'utf-8').replace(
-  'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});',
-  'f.parentNode.insertBefore(j,f);'
-);
+const html = prepareHtml(fs.readFileSync(htmlPath, 'utf-8'));
 ---
 <Fragment set:html={html} />

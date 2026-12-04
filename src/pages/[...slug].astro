@@ -1,6 +1,7 @@
 ---
 import fs from 'node:fs';
 import path from 'node:path';
+import { prepareHtml } from '../lib/prepareHtml.mjs';
 
 export function getStaticPaths() {
     const srcHtmlDir = path.resolve('src/html');
@@ -47,9 +48,6 @@ export function getStaticPaths() {
 }
 
 const { filePath } = Astro.props;
-const html = fs.readFileSync(filePath, 'utf-8').replace(
-  'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});',
-  'f.parentNode.insertBefore(j,f);'
-);
+const html = prepareHtml(fs.readFileSync(filePath, 'utf-8'));
 ---
 <Fragment set:html={html} />
