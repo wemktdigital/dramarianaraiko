@@ -55,6 +55,20 @@ document.addEventListener('click',function(ev){
 </script>
 `;
 
+const FONT_ARM = `<script id="we-ps-fonts-js">
+(function(){
+  function arm(){
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        document.querySelectorAll("style.we-ps-fonts").forEach(function(s){s.media="all"});
+      });
+    });
+  }
+  var hero=document.querySelector("img.we-ps-hero,img.we-ps-banner,img.we-ps-lcp");
+  if(hero&&!hero.complete){hero.addEventListener("load",arm);hero.addEventListener("error",arm);}
+  else arm();
+})();
+</script>`;
 const PAINT_YIELD = '<script id="we-ps-paint">void 0</script>';
 const BELOW_FOLD = `<style id="we-ps-fold">html:not(.we-ps-on) .elementor-location-single>.e-con.e-parent:has(>img.we-ps-hero)~.e-con.e-parent{content-visibility:hidden!important}</style>`;
 const LATE_CSS = `<script id="we-ps-late-js">
@@ -124,6 +138,17 @@ export function prepareHtml(html) {
 			out = out.replace('</head>', BELOW_FOLD + '</head>');
 		}
 		out = out.replace('</body>', LATE_CSS + '</body>');
+	}
+	if (!out.includes('class="we-ps-fonts"')) {
+		const fonts = out.match(/<style id="google-fonts-latin-css">[\s\S]*?<\/style>/);
+		if (fonts) {
+			out = out.replace(fonts[0], '');
+			const lateFonts = fonts[0].replace(
+				'<style id="google-fonts-latin-css">',
+				'<style id="google-fonts-latin-css" media="print" class="we-ps-fonts">'
+			);
+			out = out.replace('</body>', lateFonts + FONT_ARM + '</body>');
+		}
 	}
 	if (shortPage) {
 		out = out.replace(
