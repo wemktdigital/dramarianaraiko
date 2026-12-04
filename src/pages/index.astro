@@ -3,6 +3,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const htmlPath = path.resolve('src/html/index.html');
-const html = fs.readFileSync(htmlPath, 'utf-8');
+const html = fs.readFileSync(htmlPath, 'utf-8').replace(
+  'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});',
+  'f.parentNode.insertBefore(j,f);'
+);
 ---
 <Fragment set:html={html} />

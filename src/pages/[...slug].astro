@@ -47,6 +47,9 @@ export function getStaticPaths() {
 }
 
 const { filePath } = Astro.props;
-const html = fs.readFileSync(filePath, 'utf-8');
+const html = fs.readFileSync(filePath, 'utf-8').replace(
+  'window.wePsThird.push(function(){f.parentNode.insertBefore(j,f);});',
+  'f.parentNode.insertBefore(j,f);'
+);
 ---
 <Fragment set:html={html} />
