@@ -1,0 +1,9 @@
+---
+import LpLayout from '../../../layouts/LpLayout.astro';
+import LandingPage from '../../../components/lp/LandingPage.astro';
+import { landings } from '../../../data/lps';
+const lp = landings['tratamento-estrabismo-infantil'];
+---
+<LpLayout title={lp.seoTitle} description={lp.seoDescription} canonical={lp.path} ogImage={lp.ogImage}>
+  <LandingPage lp={lp} />
+</LpLayout>
