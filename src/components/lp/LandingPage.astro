@@ -786,12 +786,12 @@ const WA_PATH =
 	.highlight {
 		display: inline-flex;
 		align-items: center;
-		gap: 9px;
+		gap: 8px;
 		background: var(--cream);
 		color: var(--petrol);
-		border-radius: 20px;
-		padding: 8px 14px 8px 12px;
-		margin-bottom: 12px;
+		border-radius: 18px;
+		padding: 7px 12px 7px 10px;
+		margin-bottom: 11px;
 		max-width: 100%;
 	}
 	.highlight-icon {
@@ -800,18 +800,22 @@ const WA_PATH =
 		display: grid;
 		place-items: center;
 	}
+	.highlight-icon svg {
+		width: 18px;
+		height: 18px;
+	}
 	.highlight-copy {
 		display: flex;
 		flex-direction: column;
 		line-height: 1.22;
 	}
 	.highlight-copy strong {
-		font-size: 0.8rem;
+		font-size: 0.72rem;
 		font-weight: 700;
 		color: var(--petrol);
 	}
 	.highlight-copy span {
-		font-size: 0.71rem;
+		font-size: 0.66rem;
 		font-weight: 500;
 		color: #355a5e;
 		margin-top: 1px;
@@ -836,15 +840,16 @@ const WA_PATH =
 		z-index: 3;
 		display: inline-flex;
 		align-items: stretch;
-		gap: 9px;
-		background: rgba(255, 255, 255, 0.96);
-		border-radius: 11px;
-		padding: 7px 12px 7px 10px;
+		gap: 7px;
+		background: rgba(255, 255, 255, 0.76);
+		backdrop-filter: blur(6px);
+		border-radius: 9px;
+		padding: 5px 10px 5px 8px;
 		max-width: calc(100% - 24px);
-		box-shadow: 0 6px 18px rgba(0, 62, 68, 0.2);
+		box-shadow: 0 4px 14px rgba(0, 62, 68, 0.16);
 	}
 	.cred-accent {
-		width: 3.5px;
+		width: 3px;
 		border-radius: 999px;
 		background: var(--gold);
 		flex: none;
@@ -852,18 +857,19 @@ const WA_PATH =
 	.cred-copy {
 		display: flex;
 		flex-direction: column;
-		line-height: 1.22;
+		line-height: 1.2;
 	}
 	.cred-copy strong {
+		display: none;
 		color: var(--petrol);
 		font-size: 0.76rem;
 		font-weight: 700;
 	}
 	.cred-copy span {
-		color: var(--muted);
-		font-size: 0.68rem;
-		font-weight: 600;
-		margin-top: 1px;
+		color: var(--petrol);
+		font-size: 0.69rem;
+		font-weight: 700;
+		margin-top: 0;
 	}
 
 	/* Sections */
@@ -1323,6 +1329,10 @@ const WA_PATH =
 			padding: 11px 22px 11px 18px;
 			margin-bottom: 18px;
 		}
+		.highlight-icon svg {
+			width: 24px;
+			height: 24px;
+		}
 		.highlight-copy strong {
 			font-size: 0.9rem;
 		}
@@ -1344,6 +1354,7 @@ const WA_PATH =
 			right: 28px;
 			bottom: 24px;
 			gap: 12px;
+			background: rgba(255, 255, 255, 0.96);
 			border-radius: 14px;
 			padding: 11px 18px 11px 14px;
 			margin: 0;
@@ -1353,9 +1364,11 @@ const WA_PATH =
 			width: 4px;
 		}
 		.cred-copy strong {
+			display: block;
 			font-size: 0.85rem;
 		}
 		.cred-copy span {
+			color: var(--muted);
 			font-size: 0.76rem;
 			font-weight: 500;
 			margin-top: 2px;
