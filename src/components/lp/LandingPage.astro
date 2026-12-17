@@ -49,9 +49,10 @@ const WA_PATH =
 			</nav>
 			<a
 				href={CTA_HREF}
-				class="btn btn-pink btn-sm capturar-whatsapp hdr-cta"
+				class="btn btn-pink btn-sm capturar-whatsapp whatsapp hdr-cta"
 			>
 				<svg
+					class="whatsapp"
 					viewBox="0 0 24 24"
 					width="16"
 					height="16"
@@ -62,10 +63,10 @@ const WA_PATH =
 					stroke-linejoin="round"
 					aria-hidden="true"
 				>
-					<rect x="3" y="4" width="18" height="18" rx="2" />
-					<path d="M16 2v4M8 2v4M3 10h18" />
+					<rect class="whatsapp" x="3" y="4" width="18" height="18" rx="2" />
+					<path class="whatsapp" d="M16 2v4M8 2v4M3 10h18" />
 				</svg>
-				<span>Agendar Particular</span>
+				<span class="whatsapp">Agendar Particular</span>
 			</a>
 			<button
 				class="burger"
@@ -140,18 +141,19 @@ const WA_PATH =
 						<div class="hero-cta-wrap">
 							<a
 								href={CTA_HREF}
-								class="btn btn-pink btn-hero capturar-whatsapp"
+								class="btn btn-pink btn-hero capturar-whatsapp whatsapp"
 							>
 								<svg
+									class="whatsapp"
 									viewBox="0 0 448 512"
 									width="22"
 									height="22"
 									fill="currentColor"
 									aria-hidden="true"
 								>
-									<path d={WA_PATH} />
+									<path class="whatsapp" d={WA_PATH} />
 								</svg>
-								<span>Agendar Particular</span>
+								<span class="whatsapp">Agendar Particular</span>
 							</a>
 							<p class="cta-note">{lp.ctaNote}.</p>
 						</div>
@@ -431,9 +433,9 @@ const WA_PATH =
 					</div>
 					<a
 						href={CTA_HREF}
-						class="btn btn-pink btn-md capturar-whatsapp"
+						class="btn btn-pink btn-md capturar-whatsapp whatsapp"
 					>
-						<span>Agendar Particular</span>
+						<span class="whatsapp">Agendar Particular</span>
 					</a>
 				</div>
 			</div>
@@ -449,9 +451,9 @@ const WA_PATH =
 					</div>
 					<a
 						href={CTA_HREF}
-						class="btn btn-pink btn-final capturar-whatsapp"
+						class="btn btn-pink btn-final capturar-whatsapp whatsapp"
 					>
-						<span>Agendar Particular</span>
+						<span class="whatsapp">Agendar Particular</span>
 					</a>
 				</div>
 			</div>
@@ -483,18 +485,19 @@ const WA_PATH =
 
 	<a
 		href={CTA_HREF}
-		class="wa-float capturar-whatsapp"
+		class="wa-float capturar-whatsapp whatsapp"
 		aria-label="Agendar consulta particular pelo WhatsApp"
 		title="Falar pelo WhatsApp"
 	>
 		<svg
+			class="whatsapp"
 			viewBox="0 0 448 512"
 			width="30"
 			height="30"
 			fill="currentColor"
 			aria-hidden="true"
 		>
-			<path d={WA_PATH} />
+			<path class="whatsapp" d={WA_PATH} />
 		</svg>
 	</a>
 </div>
