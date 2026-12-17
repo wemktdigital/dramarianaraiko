@@ -125,7 +125,7 @@ export const landings: Record<string, LandingContent> = {
 			'Tratamento especializado de estrabismo infantil com atendimento humanizado. Consultório particular em Moema. CRM-SP 133235 | RQE 49409.',
 		ogImage: HERO,
 		badge: 'ESTRABISMO INFANTIL',
-		headline: 'Cuidado especializado para o estrabismo na infância',
+		headline: 'Tratamento Especializado para o Estrabismo Infantil',
 		subheadline:
 			'O estrabismo infantil exige avaliação precoce e acompanhamento dedicado. Uma consulta individualizada ajuda a proteger o desenvolvimento visual da criança.',
 		heroImage: HERO,
@@ -164,9 +164,9 @@ export const landings: Record<string, LandingContent> = {
 			'Oftalmopediatria com atendimento humanizado para bebês, crianças e adolescentes. Consultório particular em Moema. CRM-SP 133235 | RQE 49409.',
 		ogImage: HERO,
 		badge: 'OFTALMOPEDIATRIA',
-		headline: 'Cuidado visual especializado para bebês, crianças e adolescentes',
+		headline: 'Oftalmologista Infantil em São Paulo: cuidado especializado para seu filho.',
 		subheadline:
-			'Da primeira avaliação ao acompanhamento contínuo, o olhar infantil precisa de atenção especializada. Um atendimento acolhedor ajuda a prevenir e tratar alterações precocemente.',
+			'Com mais de 10 anos de experiência, a Dra. Mariana Mazzini Raiko oferece avaliações individualizadas para bebês, crianças e adolescentes, com atenção ao desenvolvimento visual em cada fase da infância.',
 		heroImage: HERO,
 		heroImageAlt: 'Dra. Mariana Mazzini Raiko, oftalmopediatra em São Paulo',
 		credentialTag: CRM_RQE,
