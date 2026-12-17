@@ -31,7 +31,7 @@ const site = "https://dramarianaraiko.com.br";
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <script>
+  <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag("consent", "default", {
@@ -44,8 +44,18 @@ const site = "https://dramarianaraiko.com.br";
       security_storage: "granted",
       wait_for_update: 500
     });
+    gtag("set", "ads_data_redaction", true);
+    gtag("set", "url_passthrough", true);
   </script>
-  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-PK2VKBB2");</script>
+  <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=GT-57V348HX"></script>
+  <script is:inline>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag("set", "linker", {"domains": ["dramarianaraiko.com.br"]});
+    gtag("js", new Date());
+    gtag("config", "GT-57V348HX");
+  </script>
+  <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src="https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);})(window,document,"script","dataLayer","GTM-PK2VKBB2");</script>
   <style>html,body{margin:0;padding:0;background:#fff}*,*::before,*::after{box-sizing:border-box}</style>
   <slot name="head" />
 </head>
