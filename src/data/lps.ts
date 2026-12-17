@@ -80,7 +80,7 @@ export const landings: Record<string, LandingContent> = {
 	'estrabismo-adulto': {
 		slug: 'estrabismo-adulto',
 		path: '/uncategorized/estrabismo-adulto/',
-		logoVariant: 'no-specialty',
+		logoVariant: 'full',
 		seoTitle: 'Estrabismo em Adultos em Moema | Dra. Mariana Raiko',
 		seoDescription:
 			'Tratamento especializado para o estrabismo na vida adulta. Atendimento 100% particular em Moema, São Paulo. CRM-SP 133235 | RQE 49409.',
