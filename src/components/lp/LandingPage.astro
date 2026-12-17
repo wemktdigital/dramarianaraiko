@@ -1,6 +1,6 @@
 ---
-import type { LandingContent } from '../../data/lps';
-import { CTA_HREF, CRM_RQE, ADDRESS, PHONE_DISPLAY } from '../../data/lps';
+import type { LandingContent } from "../../data/lps";
+import { CTA_HREF, CRM_RQE, ADDRESS, PHONE_DISPLAY } from "../../data/lps";
 
 interface Props {
 	lp: LandingContent;
@@ -9,27 +9,37 @@ interface Props {
 const { lp } = Astro.props;
 
 const logo =
-	lp.logoVariant === 'full'
-		? '/wp-content/uploads/2025/10/LogoDraMarianaRaiko.webp'
-		: '/wp-content/uploads/2025/10/LogoDraMarianaRaiko-sem-oftalmopediatria.webp';
+	lp.logoVariant === "full"
+		? "/wp-content/uploads/2025/10/LogoDraMarianaRaiko.webp"
+		: "/wp-content/uploads/2025/10/LogoDraMarianaRaiko-sem-oftalmopediatria.webp";
 const year = new Date().getFullYear();
 
-const [highlightTitle, highlightSub] = lp.highlight.split(' — ');
-const [stepsHeading, stepsSub] = lp.stepsTitle.split(' — ');
+const [highlightTitle, highlightSub] = lp.highlight.split(" — ");
+const [stepsHeading, stepsSub] = lp.stepsTitle.split(" — ");
 const bioParagraphs = lp.aboutBody
 	.split(/\n\s*\n/)
 	.map((p) => p.trim())
 	.filter(Boolean);
 
 const WA_PATH =
-	'M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z';
+	"M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z";
 ---
 
 <div class="lp">
 	<header class="hdr">
 		<div class="wrap hdr-in">
-			<a href="/" class="logo-link" aria-label="Dra. Mariana Raiko - início">
-				<img src={logo} alt="Dra. Mariana Raiko" class="logo" width="220" height="92" />
+			<a
+				href="/"
+				class="logo-link"
+				aria-label="Dra. Mariana Raiko - início"
+			>
+				<img
+					src={logo}
+					alt="Dra. Mariana Raiko"
+					class="logo"
+					width="220"
+					height="92"
+				/>
 			</a>
 			<nav class="nav-desktop" aria-label="Principal">
 				<a href="/">Início</a>
@@ -37,12 +47,37 @@ const WA_PATH =
 				<a href="/#atendimento">Atendimento</a>
 				<a href="/local/">Consultório</a>
 			</nav>
-			<a href={CTA_HREF} class="btn btn-pink btn-sm capturar-whatsapp hdr-cta">
-				<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+			<a
+				href={CTA_HREF}
+				class="btn btn-pink btn-sm capturar-whatsapp hdr-cta"
+			>
+				<svg
+					viewBox="0 0 24 24"
+					width="16"
+					height="16"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+					stroke-linecap="round"
+					stroke-linejoin="round"
+					aria-hidden="true"
+				>
+					<rect x="3" y="4" width="18" height="18" rx="2" />
+					<path d="M16 2v4M8 2v4M3 10h18" />
+				</svg>
 				<span>Agendar Particular</span>
 			</a>
-			<button class="burger" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mnav" data-burger>
-				<span></span><span></span><span></span>
+			<button
+				class="burger"
+				type="button"
+				aria-label="Abrir menu"
+				aria-expanded="false"
+				aria-controls="mnav"
+				data-burger
+			>
+				<span></span>
+				<span></span>
+				<span></span>
 			</button>
 		</div>
 		<nav id="mnav" class="nav-mobile" aria-label="Menu mobile" hidden>
@@ -73,13 +108,28 @@ const WA_PATH =
 
 					<div class="hero-text">
 						<p class="badge">{lp.badge}</p>
-						<span class="gold-bar hero-bar" aria-hidden="true"></span>
+						<span
+							class="gold-bar hero-bar"
+							aria-hidden="true"
+						></span>
 						<h1>{lp.headline}</h1>
 						<p class="sub">{lp.subheadline}</p>
 
 						<div class="highlight">
 							<span class="highlight-icon" aria-hidden="true">
-								<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+								<svg
+									viewBox="0 0 24 24"
+									width="24"
+									height="24"
+									fill="none"
+									stroke="currentColor"
+									stroke-width="2"
+									stroke-linecap="round"
+									stroke-linejoin="round"
+								>
+									<path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z" />
+									<path d="m9 12 2 2 4-4" />
+								</svg>
 							</span>
 							<div class="highlight-copy">
 								<strong>{highlightTitle}</strong>
@@ -88,8 +138,19 @@ const WA_PATH =
 						</div>
 
 						<div class="hero-cta-wrap">
-							<a href={CTA_HREF} class="btn btn-pink btn-hero capturar-whatsapp">
-								<svg viewBox="0 0 448 512" width="22" height="22" fill="currentColor" aria-hidden="true"><path d={WA_PATH}/></svg>
+							<a
+								href={CTA_HREF}
+								class="btn btn-pink btn-hero capturar-whatsapp"
+							>
+								<svg
+									viewBox="0 0 448 512"
+									width="22"
+									height="22"
+									fill="currentColor"
+									aria-hidden="true"
+								>
+									<path d={WA_PATH} />
+								</svg>
 								<span>Agendar Particular</span>
 							</a>
 							<p class="cta-note">{lp.ctaNote}.</p>
@@ -111,7 +172,15 @@ const WA_PATH =
 		<section class="sec info">
 			<div class="wrap info-in">
 				<div class="info-media">
-					<img class="info-img" src={lp.infoImage} alt={lp.infoImageAlt} width="1152" height="864" loading="lazy" decoding="async" />
+					<img
+						class="info-img"
+						src={lp.infoImage}
+						alt={lp.infoImageAlt}
+						width="1152"
+						height="864"
+						loading="lazy"
+						decoding="async"
+					/>
 					<div class="info-media-overlay" aria-hidden="true"></div>
 				</div>
 				<div class="info-text">
@@ -133,14 +202,65 @@ const WA_PATH =
 					{lp.cards.map((c) => (
 						<article class="card">
 							<div class="card-icon" aria-hidden="true">
-								{c.icon === 'stethoscope' && (
-									<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3"/><path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4"/><circle cx="20" cy="10" r="2"/></svg>
+								{c.icon === "stethoscope" && (
+									<svg
+										viewBox="0 0 24 24"
+										width="34"
+										height="34"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="1.8"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									>
+										<path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6 6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .3.3" />
+										<path d="M8 15v1a6 6 0 0 0 6 6 6 6 0 0 0 6-6v-4" />
+										<circle cx="20" cy="10" r="2" />
+									</svg>
 								)}
-								{c.icon === 'clipboard' && (
-									<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="M9 12h6M9 16h4"/></svg>
+								{c.icon === "clipboard" && (
+									<svg
+										viewBox="0 0 24 24"
+										width="34"
+										height="34"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="1.8"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									>
+										<rect
+											x="8"
+											y="2"
+											width="8"
+											height="4"
+											rx="1"
+										/>
+										<path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+										<path d="M9 12h6M9 16h4" />
+									</svg>
 								)}
-								{c.icon === 'target' && (
-									<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/><path d="M16 8l4-4M17 4h3v3"/></svg>
+								{c.icon === "target" && (
+									<svg
+										viewBox="0 0 24 24"
+										width="34"
+										height="34"
+										fill="none"
+										stroke="currentColor"
+										stroke-width="1.8"
+										stroke-linecap="round"
+										stroke-linejoin="round"
+									>
+										<circle cx="12" cy="12" r="9" />
+										<circle cx="12" cy="12" r="5" />
+										<circle
+											cx="12"
+											cy="12"
+											r="1.5"
+											fill="currentColor"
+										/>
+										<path d="M16 8l4-4M17 4h3v3" />
+									</svg>
 								)}
 							</div>
 							<h3>{c.title}</h3>
@@ -163,14 +283,51 @@ const WA_PATH =
 						{lp.reasons.map((r) => (
 							<li>
 								<span class="r-icon" aria-hidden="true">
-									{r.icon === 'medal' && (
-										<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5.5"/><path d="m8.8 13.8-1.3 7.2 4.5-2.6 4.5 2.6-1.3-7.2"/></svg>
+									{r.icon === "medal" && (
+										<svg
+											viewBox="0 0 24 24"
+											width="26"
+											height="26"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="1.8"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+										>
+											<circle cx="12" cy="9" r="5.5" />
+											<path d="m8.8 13.8-1.3 7.2 4.5-2.6 4.5 2.6-1.3-7.2" />
+										</svg>
 									)}
-									{r.icon === 'people' && (
-										<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="3.5"/><path d="M22 21v-2a3.5 3.5 0 0 0-2.6-3.4M15.5 3.6a3.5 3.5 0 0 1 0 6.8"/></svg>
+									{r.icon === "people" && (
+										<svg
+											viewBox="0 0 24 24"
+											width="26"
+											height="26"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="1.8"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+										>
+											<path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+											<circle cx="8.5" cy="7" r="3.5" />
+											<path d="M22 21v-2a3.5 3.5 0 0 0-2.6-3.4M15.5 3.6a3.5 3.5 0 0 1 0 6.8" />
+										</svg>
 									)}
-									{r.icon === 'pin' && (
-										<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>
+									{r.icon === "pin" && (
+										<svg
+											viewBox="0 0 24 24"
+											width="26"
+											height="26"
+											fill="none"
+											stroke="currentColor"
+											stroke-width="1.8"
+											stroke-linecap="round"
+											stroke-linejoin="round"
+										>
+											<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z" />
+											<circle cx="12" cy="10" r="3" />
+										</svg>
 									)}
 								</span>
 								<span class="r-text">{r.text}</span>
@@ -197,14 +354,51 @@ const WA_PATH =
 								<div class="step-pill">{s.title}</div>
 								<div class="step-phone" aria-hidden="true">
 									<div class="step-phone-inner">
-										{s.icon === 'whatsapp' && (
-											<svg viewBox="0 0 448 512" width="50" height="50" fill="currentColor"><path d={WA_PATH}/></svg>
+										{s.icon === "whatsapp" && (
+											<svg
+												viewBox="0 0 448 512"
+												width="50"
+												height="50"
+												fill="currentColor"
+											>
+												<path d={WA_PATH} />
+											</svg>
 										)}
-										{s.icon === 'chat' && (
-											<svg viewBox="0 0 24 24" width="50" height="50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 14a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 8h8M8 12h5"/></svg>
+										{s.icon === "chat" && (
+											<svg
+												viewBox="0 0 24 24"
+												width="50"
+												height="50"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.6"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+											>
+												<path d="M21 14a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+												<path d="M8 8h8M8 12h5" />
+											</svg>
 										)}
-										{s.icon === 'calendar' && (
-											<svg viewBox="0 0 24 24" width="50" height="50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 10h18M8 14h2M14 14h2M8 17h2M14 17h2"/></svg>
+										{s.icon === "calendar" && (
+											<svg
+												viewBox="0 0 24 24"
+												width="50"
+												height="50"
+												fill="none"
+												stroke="currentColor"
+												stroke-width="1.6"
+												stroke-linecap="round"
+												stroke-linejoin="round"
+											>
+												<rect
+													x="3"
+													y="4"
+													width="18"
+													height="17"
+													rx="2"
+												/>
+												<path d="M16 2v4M8 2v4M3 10h18M8 14h2M14 14h2M8 17h2M14 17h2" />
+											</svg>
 										)}
 									</div>
 								</div>
@@ -218,16 +412,27 @@ const WA_PATH =
 		<!-- SOBRE -->
 		<section class="sec about">
 			<div class="wrap about-in">
-				<img class="about-img" src={lp.aboutImage} alt="Dra. Mariana Mazzini Raiko" width="1000" height="1500" loading="lazy" decoding="async" />
+				<img
+					class="about-img"
+					src={lp.aboutImage}
+					alt="Dra. Mariana Mazzini Raiko"
+					width="1000"
+					height="1500"
+					loading="lazy"
+					decoding="async"
+				/>
 				<div class="about-text">
 					<h2 class="about-title">{lp.aboutSectionTitle}</h2>
-					<p class="crm">{CRM_RQE.replace(' | ', ' • ')}</p>
+					<p class="crm">{CRM_RQE.replace(" | ", " • ")}</p>
 					<div class="bio">
 						{bioParagraphs.map((paragraph) => (
 							<p>{paragraph}</p>
 						))}
 					</div>
-					<a href={CTA_HREF} class="btn btn-pink btn-md capturar-whatsapp">
+					<a
+						href={CTA_HREF}
+						class="btn btn-pink btn-md capturar-whatsapp"
+					>
 						<span>Agendar Particular</span>
 					</a>
 				</div>
@@ -242,7 +447,10 @@ const WA_PATH =
 						<h2>{lp.finalTitle}</h2>
 						<p>{lp.finalText}</p>
 					</div>
-					<a href={CTA_HREF} class="btn btn-pink btn-final capturar-whatsapp">
+					<a
+						href={CTA_HREF}
+						class="btn btn-pink btn-final capturar-whatsapp"
+					>
 						<span>Agendar Particular</span>
 					</a>
 				</div>
@@ -253,10 +461,18 @@ const WA_PATH =
 	<footer class="ftr">
 		<div class="wrap">
 			<p class="disclaimer">
-				As informações deste site têm caráter exclusivamente informativo e não substituem a consulta médica. O diagnóstico e o tratamento dependem de avaliação individualizada com médico oftalmologista. Em conformidade com o Código de Ética Médica e as normas do CFM, não são prometidos resultados.
+				As informações deste site têm caráter exclusivamente informativo
+				e não substituem a consulta médica. O diagnóstico e o tratamento
+				dependem de avaliação individualizada com médico oftalmologista.
+				Em conformidade com o Código de Ética Médica e as normas do CFM,
+				não são prometidos resultados.
 			</p>
-			<p class="ftr-crm"><strong>Dra. Mariana Mazzini Raiko</strong> · {CRM_RQE}</p>
-			<p class="ftr-addr">{ADDRESS} · {PHONE_DISPLAY}</p>
+			<p class="ftr-crm">
+				<strong>Dra. Mariana Mazzini Raiko</strong> · {CRM_RQE}
+			</p>
+			<p class="ftr-addr">
+				{ADDRESS} · {PHONE_DISPLAY}
+			</p>
 			<p class="ftr-copy">
 				© {year} Dra. Mariana Raiko. Todos os direitos reservados. ·
 				<a href="/termos-de-uso/">Termos de uso</a> ·
@@ -264,20 +480,37 @@ const WA_PATH =
 			</p>
 		</div>
 	</footer>
+
+	<a
+		href={CTA_HREF}
+		class="wa-float capturar-whatsapp"
+		aria-label="Agendar consulta particular pelo WhatsApp"
+		title="Falar pelo WhatsApp"
+	>
+		<svg
+			viewBox="0 0 448 512"
+			width="30"
+			height="30"
+			fill="currentColor"
+			aria-hidden="true"
+		>
+			<path d={WA_PATH} />
+		</svg>
+	</a>
 </div>
 
 <script>
-	const btn = document.querySelector<HTMLButtonElement>('[data-burger]');
-	const nav = document.getElementById('mnav');
+	const btn = document.querySelector<HTMLButtonElement>("[data-burger]");
+	const nav = document.getElementById("mnav");
 	if (btn && nav) {
-		btn.addEventListener('click', () => {
-			const open = btn.getAttribute('aria-expanded') === 'true';
-			btn.setAttribute('aria-expanded', String(!open));
+		btn.addEventListener("click", () => {
+			const open = btn.getAttribute("aria-expanded") === "true";
+			btn.setAttribute("aria-expanded", String(!open));
 			nav.hidden = open;
 		});
-		nav.querySelectorAll('a').forEach((a) =>
-			a.addEventListener('click', () => {
-				btn.setAttribute('aria-expanded', 'false');
+		nav.querySelectorAll("a").forEach((a) =>
+			a.addEventListener("click", () => {
+				btn.setAttribute("aria-expanded", "false");
 				nav.hidden = true;
 			}),
 		);
@@ -299,11 +532,15 @@ const WA_PATH =
 		--ink: #2c3a3d;
 		--muted: #5b696c;
 		--nav: #4c585b;
-		font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', sans-serif;
+		font-family:
+			"Montserrat",
+			system-ui,
+			-apple-system,
+			"Segoe UI",
+			sans-serif;
 		color: var(--ink);
 		background: #fff;
 		line-height: 1.6;
-		overflow-x: clip;
 		-webkit-font-smoothing: antialiased;
 	}
 	.lp *,
@@ -356,7 +593,10 @@ const WA_PATH =
 		padding: 13px 28px;
 		border-radius: 999px;
 		box-shadow: 0 6px 18px rgba(229, 73, 141, 0.28);
-		transition: transform 0.18s ease, background 0.18s ease, box-shadow 0.18s ease;
+		transition:
+			transform 0.18s ease,
+			background 0.18s ease,
+			box-shadow 0.18s ease;
 		font-size: 0.95rem;
 		line-height: 1.2;
 		white-space: nowrap;
@@ -465,7 +705,12 @@ const WA_PATH =
 	}
 	.hero-box {
 		position: relative;
-		background: linear-gradient(135deg, #00929a 0%, #007d85 55%, #006d75 100%);
+		background: linear-gradient(
+			135deg,
+			#00929a 0%,
+			#007d85 55%,
+			#006d75 100%
+		);
 		color: #fff;
 		border-radius: 32px;
 		overflow: hidden;
@@ -491,8 +736,16 @@ const WA_PATH =
 		position: absolute;
 		inset: 0;
 		background:
-			linear-gradient(180deg, rgba(0, 125, 133, 0) 58%, rgba(0, 117, 125, 0.92) 100%),
-			linear-gradient(90deg, rgba(0, 146, 154, 0.25) 0%, rgba(0, 146, 154, 0) 35%);
+			linear-gradient(
+				180deg,
+				rgba(0, 125, 133, 0) 58%,
+				rgba(0, 117, 125, 0.92) 100%
+			),
+			linear-gradient(
+				90deg,
+				rgba(0, 146, 154, 0.25) 0%,
+				rgba(0, 146, 154, 0) 35%
+			);
 		pointer-events: none;
 	}
 	.hero-text {
@@ -533,7 +786,7 @@ const WA_PATH =
 		gap: 12px;
 		background: var(--cream);
 		color: var(--petrol);
-		border-radius: 36px;
+		border-radius: 999px;
 		padding: 11px 22px 11px 18px;
 		margin-bottom: 18px;
 		max-width: 100%;
@@ -655,11 +908,16 @@ const WA_PATH =
 	.info-media-overlay {
 		position: absolute;
 		inset: 0;
-		background: linear-gradient(90deg, rgba(0, 128, 136, 0.72) 0%, rgba(0, 128, 136, 0.28) 28%, rgba(0, 128, 136, 0) 56%);
+		background: linear-gradient(
+			90deg,
+			rgba(0, 128, 136, 0.72) 0%,
+			rgba(0, 128, 136, 0.28) 28%,
+			rgba(0, 128, 136, 0) 56%
+		);
 		pointer-events: none;
 	}
 	.info-media-overlay::before {
-		content: '';
+		content: "";
 		position: absolute;
 		left: 24px;
 		top: 22%;
@@ -744,10 +1002,15 @@ const WA_PATH =
 		padding: 16px 0 28px;
 	}
 	.steps-box {
-		background: linear-gradient(160deg, #00949c 0%, #007d85 55%, #006c74 100%);
+		background: linear-gradient(
+			160deg,
+			#00949c 0%,
+			#007d85 55%,
+			#006c74 100%
+		);
 		color: #fff;
 		border-radius: 30px;
-		padding: 36px 20px 30px;
+		padding: 40px 22px 0;
 		overflow: hidden;
 	}
 	.steps-header {
@@ -811,18 +1074,19 @@ const WA_PATH =
 	.step-phone {
 		width: 100%;
 		max-width: 210px;
-		height: 116px;
+		height: 128px;
 		background: rgba(255, 255, 255, 0.92);
-		border-radius: 22px;
-		padding: 10px;
-		box-shadow: 0 6px 16px rgba(0, 60, 66, 0.14);
+		border-radius: 26px 26px 0 0;
+		padding: 10px 10px 0;
+		box-shadow: 0 -4px 16px rgba(0, 60, 66, 0.12);
 	}
 	.step-phone-inner {
 		width: 100%;
 		height: 100%;
 		background: #f1fafa;
-		border-radius: 15px;
+		border-radius: 18px 18px 0 0;
 		border: 1px solid rgba(0, 146, 154, 0.14);
+		border-bottom: 0;
 		display: grid;
 		place-items: center;
 		color: var(--teal-dark);
@@ -937,7 +1201,7 @@ const WA_PATH =
 			gap: 24px;
 		}
 		.steps-grid::before {
-			content: '';
+			content: "";
 			position: absolute;
 			left: 16.5%;
 			right: 16.5%;
@@ -945,19 +1209,6 @@ const WA_PATH =
 			height: 1.5px;
 			background: rgba(255, 255, 255, 0.55);
 			z-index: 0;
-		}
-		.steps-box {
-			padding: 40px 24px 0;
-		}
-		.step-phone {
-			height: 128px;
-			border-radius: 26px 26px 0 0;
-			padding: 10px 10px 0;
-			box-shadow: 0 -4px 16px rgba(0, 60, 66, 0.12);
-		}
-		.step-phone-inner {
-			border-radius: 18px 18px 0 0;
-			border-bottom: 0;
 		}
 		.lp .btn-final {
 			width: auto;
@@ -1020,8 +1271,19 @@ const WA_PATH =
 		}
 		.hero-media-fade {
 			background:
-				linear-gradient(90deg, #00848c 0%, #00848c 16%, rgba(0, 132, 140, 0.92) 26%, rgba(0, 132, 140, 0.45) 40%, rgba(0, 132, 140, 0) 58%),
-				linear-gradient(180deg, rgba(0, 146, 154, 0.08) 0%, rgba(0, 118, 126, 0.14) 100%);
+				linear-gradient(
+					90deg,
+					#00848c 0%,
+					#00848c 16%,
+					rgba(0, 132, 140, 0.92) 26%,
+					rgba(0, 132, 140, 0.45) 40%,
+					rgba(0, 132, 140, 0) 58%
+				),
+				linear-gradient(
+					180deg,
+					rgba(0, 146, 154, 0.08) 0%,
+					rgba(0, 118, 126, 0.14) 100%
+				);
 		}
 		.hero-text {
 			width: 54%;
@@ -1109,8 +1371,43 @@ const WA_PATH =
 		}
 	}
 
+	/* Floating WhatsApp */
+	.lp .wa-float {
+		position: fixed;
+		right: 20px;
+		bottom: 20px;
+		z-index: 60;
+		width: 58px;
+		height: 58px;
+		border-radius: 50%;
+		background: #25d366;
+		color: #fff;
+		display: grid;
+		place-items: center;
+		box-shadow: 0 8px 24px rgba(37, 211, 102, 0.42);
+		text-decoration: none;
+		transition:
+			transform 0.2s ease,
+			background 0.2s ease,
+			box-shadow 0.2s ease;
+	}
+	.lp .wa-float:hover {
+		background: #1ebe5d;
+		color: #fff;
+		transform: translateY(-2px) scale(1.04);
+		box-shadow: 0 12px 28px rgba(37, 211, 102, 0.5);
+	}
+	.lp .wa-float:active {
+		transform: scale(0.96);
+	}
+	.lp .wa-float:focus-visible {
+		outline: 3px solid var(--gold);
+		outline-offset: 3px;
+	}
+
 	@media (prefers-reduced-motion: reduce) {
-		.lp .btn {
+		.lp .btn,
+		.lp .wa-float {
 			transition: none;
 		}
 	}
